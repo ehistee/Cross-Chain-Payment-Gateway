@@ -141,7 +141,6 @@
     (ok amount)
   )
 )
-
 ;; Create a cross-chain payment
 (define-public (create-payment (recipient (buff 64)) (amount uint) (target-chain uint))
   (let (
