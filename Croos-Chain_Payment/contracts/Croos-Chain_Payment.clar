@@ -211,7 +211,6 @@
     (ok true)
   )
 )
-
 ;; Cancel a payment (by sender or when expired)
 (define-public (cancel-payment (payment-id uint))
   (let ((payment-data (unwrap! (map-get? payments payment-id) ERR-PAYMENT-NOT-FOUND)))
