@@ -242,7 +242,6 @@
     (ok true)
   )
 )
-
 ;; Process incoming cross-chain payment
 (define-public (process-incoming-payment 
   (sender (buff 64)) 
