@@ -303,7 +303,6 @@
     (ok true)
   )
 )
-
 ;; Revoke bridge authorization
 (define-public (revoke-bridge (bridge principal))
   (begin
