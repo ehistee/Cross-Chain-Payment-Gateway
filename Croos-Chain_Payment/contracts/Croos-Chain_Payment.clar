@@ -295,7 +295,6 @@
 )
 
 ;; Admin functions
-
 ;; Authorize a bridge
 (define-public (authorize-bridge (bridge principal))
   (begin
