@@ -112,7 +112,6 @@
               (or (is-eq target-chain-id CHAIN-BSC)
                   (is-eq target-chain-id CHAIN-STACKS)))))
 )
-
 ;; Data Variables for timestamp tracking
 (define-data-var current-timestamp uint u0)
 (define-data-var expiration-period uint u86400) ;; 24 hours in seconds
