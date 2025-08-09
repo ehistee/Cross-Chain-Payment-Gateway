@@ -187,7 +187,6 @@
     (ok payment-id)
   )
 )
-
 ;; Complete a cross-chain payment (called by authorized bridge)
 (define-public (complete-payment (payment-id uint) (bridge-hash (buff 32)))
   (let ((payment-data (unwrap! (map-get? payments payment-id) ERR-PAYMENT-NOT-FOUND)))
