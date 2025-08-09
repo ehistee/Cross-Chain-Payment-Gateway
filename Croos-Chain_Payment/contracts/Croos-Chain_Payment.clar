@@ -132,7 +132,6 @@
     (ok amount)
   )
 )
-
 ;; Withdraw funds from the gateway
 (define-public (withdraw (amount uint))
   (let ((current-balance (get-user-balance tx-sender)))
